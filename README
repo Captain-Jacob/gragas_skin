@@ -1,0 +1,110 @@
+# Nightreign Gragas Skin Update – Elden Ring Mod
+
+This repository contains my updated version of the **Gragas Skin Mod** for *Elden Ring*, originally created by the author of the mod below:
+
+Original Mod:  
+https://www.nexusmods.com/eldenring/mods/7015
+
+The purpose of this update is to bring the **Nightreign (Wylder)** variant to the newest Elden Ring versions and provide an easy structure so users can replace the skin for **any other armor slot** by changing file numbers only.
+
+
+## Updated Files
+
+The files included here represent the **Nightreign** update.  
+To use another character/variant, simply rename the files to match the desired ID from the list below.
+
+
+## Available Character ID List
+
+### Wylder Set
+BD_M_5000 – Wylder  
+BD_M_5100 – Wylder Dawn  
+BD_M_5200 – Wylder Darkness  
+BD_M_5300 – Wylder Brooch  
+BD_M_5500 – Abysswalker  
+BD_M_5600 – Lion Knight  
+
+### Guardian Set
+BD_M_5010 – Guardian  
+BD_M_5110 – Guardian Dawn  
+BD_M_5210 – Guardian Darkness  
+BD_M_5310 – Guardian Helmet  
+BD_M_5510 – Sunlight Knight  
+BD_M_5610 – Wayfarer  
+
+### Ironeye Set
+BD_M_5020 – Ironeye  
+BD_M_5025 – Ironeye (No Weapon)  
+BD_M_5120 – Ironeye Dawn  
+BD_M_5220 – Ironeye Darkness  
+BD_M_5320 – Ironeye Detail  
+BD_M_5520 – Ringfinger  
+BD_M_5620 – Sellsword  
+
+### Duchess Set
+BD_M_5030 – Duchess  
+BD_M_5031 – Duchess Hood  
+BD_M_5130 – Duchess Dawn  
+BD_M_5230 – Duchess Darkness  
+BD_M_5330 – Duchess Detail  
+BD_M_5530 – Black Leather  
+BD_M_5630 – Wraith  
+
+### Raider Set
+BD_M_5040 – Raider  
+BD_M_5140 – Raider Dawn  
+BD_M_5240 – Raider Darkness  
+BD_M_5340 – Raider Bone  
+BD_M_5540 – Rock-like  
+BD_M_5640 – Catarina  
+
+### Revenant Set
+BD_M_5050 – Revenant  
+BD_M_5150 – Revenant Dawn  
+BD_M_5250 – Revenant Darkness  
+BD_M_5350 – Revenant Detail  
+BD_M_5550 – The Sister in the Painting  
+BD_M_5650 – Dragon School  
+
+### Recluse Set
+BD_M_5060 – Recluse Hat  
+BD_M_5160 – Recluse Dawn  
+BD_M_5260 – Recluse Darkness  
+BD_M_5360 – Recluse No Hat  
+BD_M_5560 – Heretic Sorcerer  
+BD_M_5660 – Emerald Fate  
+
+### Executor Set
+BD_M_5070 – Executor  
+BD_M_5170 – Executor Dawn  
+BD_M_5270 – Executor Darkness  
+BD_M_5370 – Executor Damaged  
+BD_M_5570 – Thorns  
+BD_M_5670 – Sable Church  
+
+### Scholar
+BD_M_5080 – Scholar  
+
+### Undertaker
+BD_M_5090 – Undertaker  
+
+
+## How to Install
+
+1. Download the updated Nightreign (Wylder) files from this repository.  
+2. Place them inside your **mod folder** (e.g., Mod Engine 2 → `mod/parts`).  
+3. If you want a different armor variant, **rename the files** to match the character ID you want.  
+4. Launch the game through your mod loader.
+
+
+## Credits
+
+- Original Mod Author: “Gragas Skin Mod” creator  
+- Update & Nightreign Version: Me  
+- Elden Ring by FromSoftware
+
+
+## License
+
+This update is **free** and for **personal, non-commercial use only**.  
+All original content belongs to their respective creators.
