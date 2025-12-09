@@ -5,8 +5,7 @@ This repository contains my updated version of the Gragas Skin Mod for Elden Rin
 Original Mod:  
 https://www.nexusmods.com/eldenring/mods/7015
 
-The purpose of this update is to bring the **Nightreign (Wylder)** variant to the newest Elden Ring versions and provide an easy structure so users can replace the skin for **any other armor slot** by changing file numbers only.
-
+The purpose of this update is bring gragas skin to nighreign
 
 ## Updated Files
 
@@ -91,7 +90,7 @@ BD_M_5090 – Undertaker
 
 ## How to Install
 
-1. Download the updated Nightreign (Wylder) files from this repository.  
+1. Download the updated Nightreig files from this repository.
 2. Place them inside your mod folder (e.g., Mod Engine 2 → `mod/parts`).   
 3. Launch the game through your mod loader.
 
